@@ -1902,7 +1902,7 @@ verifies the signed provenance and rejects a failed verification.
 
 ## Plugins
 
-AI-DLC's own plugins (test-pro and those that follow) share one `aidlc-plugins`
+AI-DLC's own plugins (test-pro, phase-insights and those that follow) share one `aidlc-plugins`
 catalogue, which a native install keeps at one path across releases:
 `${XDG_DATA_HOME:-$HOME/.local/share}/aidlc/plugins/` on Linux and macOS,
 `%LOCALAPPDATA%\aidlc\plugins\` on Windows. The installer prints the full path

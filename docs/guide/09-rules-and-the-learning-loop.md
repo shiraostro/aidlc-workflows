@@ -134,6 +134,14 @@ A kept learning is appended to an already-selected rule file (`project.md` or `t
 
 What waits for the next compile is the **selection**: a brand-new rule file enters the chain, and a new Sensor binds and fires, only when the stage graph is next compiled. This is the stability property a router gets from BGP: the compiled selection doesn't recompute mid-packet-flight. The rule *text* inside the selected files is read fresh each stage, so a correction you kept does not sit idle for the rest of the run.
 
+### A look back over the whole phase
+
+The learnings question looks at one stage at a time. The optional
+[phase-insights plugin](../../plugins/phase-insights/README.md) adds a look back
+over all of Ideation just before its final approval: up to three insights on why
+work was sent back, each naming where in the record it shows, with an offer to
+keep any of them for next time.
+
 ---
 
 ## Worked example: a banking project
