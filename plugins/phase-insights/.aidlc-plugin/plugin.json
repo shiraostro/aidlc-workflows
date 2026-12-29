@@ -1,0 +1,21 @@
+{
+  "name": "phase-insights",
+  "version": "0.1.0",
+  "description": "Looks back over the whole Ideation phase before its last approval: gathers what was sent back, what reviews kept finding and which answers changed, and offers up to three evidence-backed insights to keep for next time.",
+  "author": { "name": "AWS AIDLC" },
+  "dependencies": ["core@>=2.12.0"],
+  "aidlc": {
+    "contributes": {
+      "overlays": "contributions/",
+      "sensors": "sensors/",
+      "tools": "tools/",
+      "memory": "memory/"
+    },
+    "commands": {
+      "phase-insights-facts": {
+        "script": "tools/phase-insights-facts.ts",
+        "description": "Print what happened across the Ideation phase of one piece of work"
+      }
+    }
+  }
+}
